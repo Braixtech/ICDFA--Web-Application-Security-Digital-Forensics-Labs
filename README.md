@@ -259,3 +259,54 @@ ICDFA--Web-Application-Security-Digital-Forensics-Labs/
 │
 ├── LICENSE
 └── README.md
+
+## Related Resources
+ICDFA Official Website
+
+ICDFA Course Catalog
+
+OWASP Top 10
+
+Wireshark Documentation
+
+NIST Computer Forensics Guidance
+
+## 📞 Contact Information
+
+Field	Details
+Student Name	Ibrahim Ishaku
+Registration No.	2025/FWSD/11334
+Programme	Fellowship in Web Application Security & Digital Forensics
+Email	fwsd2511334@students.icdfa.edu.ng
+GitHub	github.com/Braixtech
+LinkedIn	linkedin.com/in/ibrahim-ishaku
+
+##🔗 Quick Links
+Phase 1 Courses
+
+Phase 2 Courses
+
+Programme Objectives
+
+Tools & Technologies
+
+Repository Structure
+
+## 📄 License
+This repository contains coursework, case study reports, and portfolio projects completed as part of the Fellowship in Web Application Security & Digital Forensics programme at ICDFA. All work is original and submitted for educational and assessment purposes.
+
+The written case-study reports, screenshots, and evidence-derived artefacts are the author's original academic work and are provided for assessment and portfolio purposes only. They may not be redistributed or reused without the author's written permission.
+
+## ⚠️ Disclaimer
+This repository is intended for educational and academic purposes only.
+
+All labs and case studies were performed in controlled environments using test data, virtual machines, and authorised course artefacts.
+
+No live systems, production networks, external accounts, or third-party infrastructure were contacted during any exercise.
+
+Evidence files were preserved using cryptographic hashes, and unrelated personal data was redacted from screenshots.
+
+Tools and techniques documented here are for defensive and investigative purposes only.
+
+ ## ICDFA — Fellowship in Web Application Security & Digital Forensics
+Batch B2025 · School of Basic Vocational Training (SVT) · Graduated with Distinction
