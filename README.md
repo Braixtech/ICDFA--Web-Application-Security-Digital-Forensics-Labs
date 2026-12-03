@@ -8,7 +8,7 @@
 ![Duration](https://img.shields.io/badge/Duration-12%20Months-lightgrey)
 ![Courses](https://img.shields.io/badge/Courses-18-green)
 ![Credit%20Hours](https://img.shields.io/badge/Credit%20Hours-88-brightgreen)
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
+![Status](https://img.shields.io/badge/Status-Completed%20(With%20Distinction)-success)
 
 ---
 
@@ -28,6 +28,15 @@
 
 ---
 
+## 🏆 Academic Achievement
+
+- **Award:** Certified in Web Application Security and Digital Forensics (CWASDF)
+- **Classification:** **Distinction**
+- **Cumulative GPA:** **4.83 / 5.00**
+- **Graduation Date:** 23 November 2026
+
+---
+
 ## 📊 Programme Overview
 
 The **Fellowship in Web Application Security & Digital Forensics** is a 12-month programme designed to develop practical, industry-aligned skills in web application security, penetration testing, and digital forensics. The programme is delivered in two phases, comprising **18 courses** and **88 credit hours** of combined lecture and laboratory work.
@@ -35,7 +44,7 @@ The **Fellowship in Web Application Security & Digital Forensics** is a 12-month
 | Phase | Courses | Focus Area | Status |
 | --- | --- | --- | --- |
 | **Phase 1** | 9 Courses | Web Application Security & Penetration Testing | ✅ Completed |
-| **Phase 2** | 9 Courses | Digital Forensics & Investigation | 🔄 Ongoing |
+| **Phase 2** | 9 Courses | Digital Forensics & Investigation | ✅ Completed |
 
 ---
 
@@ -113,7 +122,7 @@ Community engagement and social impact initiatives in cybersecurity, promoting a
 
 ---
 
-## 📗 Phase 2 — Digital Forensics 🔄 Ongoing
+## 📗 Phase 2 — Digital Forensics ✅ Completed
 
 ### BVDF201 — Basic Computer Skills for Digital Forensics
 
@@ -233,7 +242,7 @@ Upon completion of this programme, graduates will be able to:
 
 ## 📁 Repository Structure
 
-```text
+
 ICDFA--Web-Application-Security-Digital-Forensics-Labs/
 │
 ├── SBT-DF203-Basic-Networking-Skills/
@@ -250,61 +259,3 @@ ICDFA--Web-Application-Security-Digital-Forensics-Labs/
 │
 ├── LICENSE
 └── README.md
-```
-
----
-
-## 📚 Related Resources
-
-- [ICDFA Official Website](https://icdfa.org)
-- [ICDFA Course Catalog](https://icdfa.org/courses)
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Wireshark Documentation](https://www.wireshark.org/docs/)
-- [NIST Computer Forensics Guidance](https://www.nist.gov/itl/ssd/software-quality-group/computer-forensics-tool-testing-program-cftt)
-
----
-
-## 📞 Contact Information
-
-| Field | Details |
-| --- | --- |
-| **Student Name** | Ibrahim Ishaku |
-| **Registration No.** | 2025/FWSD/11334 |
-| **Programme** | Fellowship in Web Application Security & Digital Forensics |
-| **Email** | fwsd2511334@students.icdfa.edu.ng |
-| **GitHub** | [github.com/Braixtech](https://github.com/Braixtech/) |
-| **LinkedIn** | [linkedin.com/in/ibrahim-ishaku](https://www.linkedin.com/in/ibrahim-ishaku/) |
-
----
-
-## 🔗 Quick Links
-
-- [Phase 1 Courses](#-phase-1--web-application-security--completed)
-- [Phase 2 Courses](#-phase-2--digital-forensics--ongoing)
-- [Programme Objectives](#-programme-objectives)
-- [Tools & Technologies](#️-key-tools--technologies)
-- [Repository Structure](#-repository-structure)
-
----
-
-## 📄 License
-
-This repository contains coursework, case study reports, and portfolio projects completed as part of the **Fellowship in Web Application Security & Digital Forensics** programme at **ICDFA**. All work is original and submitted for educational and assessment purposes.
-
-The written case-study reports, screenshots, and evidence-derived artefacts are the author's original academic work and are provided for assessment and portfolio purposes only. They may not be redistributed or reused without the author's written permission.
-
----
-
-## ⚠️ Disclaimer
-
-This repository is intended for **educational and academic purposes only**.
-
-- All labs and case studies were performed in controlled environments using test data, virtual machines, and authorised course artefacts.
-- No live systems, production networks, external accounts, or third-party infrastructure were contacted during any exercise.
-- Evidence files were preserved using cryptographic hashes, and unrelated personal data was redacted from screenshots.
-- Tools and techniques documented here are for defensive and investigative purposes only.
-
----
-
-> **ICDFA — Fellowship in Web Application Security & Digital Forensics**
-> Batch B2025 · School of Basic Vocational Training (SVT)
